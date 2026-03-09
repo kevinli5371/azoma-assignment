@@ -1,1 +1,11 @@
+venv
+.env
+node_modules
+dist
+.env
+__pycache__
+app.db
+storage
 .venv
+.env
+.DS_Store
